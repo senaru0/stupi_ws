@@ -1,2 +1,1 @@
-# yuruyus
-strava + bomberman
+
